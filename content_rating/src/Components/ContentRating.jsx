@@ -23,7 +23,27 @@ class ContentRating extends Component {
     return (
       <>
         <div className="content-rating">
-          <p>Coding is fun!</p>
+          <p>
+            In a world overflowing with digital experiences, discovering and
+            appreciating content that truly resonates can feel both exciting and
+            overwhelming. Thoughtful content invites us to pause, reflect, and
+            sometimes change our perspective; it can entertain, inform, and
+            connect us to new ideas and communities. When we encounter something
+            compelling, a simple like or dislike becomes a quick, meaningful
+            signal: it helps creators understand what sparks curiosity, helps
+            platforms surface more of what enriches our time, and helps other
+            users find what’s worth their attention. Great content balances
+            clarity of purpose with creativity, offers value without pretense,
+            and treats its audience with respect—encouraging conversation rather
+            than shutting it down. Whether it’s a short clip that brightens your
+            day, a detailed article that answers a long-standing question, or a
+            thoughtful post that challenges your assumptions, the most impactful
+            pieces earn engagement because they are honest, well-crafted, and
+            relevant. As you explore, try to be mindful: rate what you genuinely
+            feel, share constructive feedback when possible, and remember that
+            every small interaction contributes to a healthier, more interesting
+            ecosystem of ideas.
+          </p>
           <div className="rating-buttons">
             <button className="like-button" onClick={this.state.handleLike}>
               Like ({this.state.likes})
