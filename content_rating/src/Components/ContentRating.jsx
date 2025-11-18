@@ -25,8 +25,13 @@ class ContentRating extends Component {
         <div className="content-rating">
           <p>Coding is fun!</p>
           <div className="rating-buttons">
-            <button className="like-button">Like ({this.state.likes})</button>
-            <button className="dislike-button">
+            <button className="like-button" onClick={this.state.handleLike}>
+              Like ({this.state.likes})
+            </button>
+            <button
+              className="dislike-button"
+              onClick={this.state.handleDislike}
+            >
               Dislike ({this.state.dislikes})
             </button>
           </div>
